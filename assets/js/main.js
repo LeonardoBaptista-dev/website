@@ -127,7 +127,6 @@
     skSecD: 'LGPD (Brazil’s data protection law), Marco Civil log retention, multi-tenant isolation',
     skBiz: 'Business',
     skBizD: 'Ten years as a business owner, sales, customer service and business planning',
-    skLangs: 'I also write Java and C/C++.',
 
     ctTitle: 'Have a product you want to get off the ground?',
     ctText: 'I am open to roles, projects and conversations about AI for business. I am based in Curitiba, Brazil, and work in a hybrid setup.',
