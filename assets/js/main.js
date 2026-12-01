@@ -20,7 +20,7 @@
     langShort: 'PT',
     langLabel: 'Ler em português',
     langAttr: 'pt-BR',
-    badge: 'Systems Analysis and Development, IFPR, class of 2026',
+    badge: 'Associate degree in Systems Analysis and Development, IFPR, 2026',
     role: 'AI developer and full stack engineer',
     pitch: 'I build web products with applied AI: Python backends, full stack platforms, LLM agents and IoT. Before I wrote code, I spent ten years running my own company.',
     ctaProjects: 'See projects',
