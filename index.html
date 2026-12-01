@@ -1,142 +1,411 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Leonardo Baptista | Desenvolvedor de IA e software full stack</title>
+  <meta name="description" content="Desenvolvedor de IA e software full stack em Curitiba. Backend em Python, plataformas web, agentes com LLMs e IoT. Tecnólogo em ADS pelo IFPR.">
+  <meta name="author" content="Leonardo Baptista">
+  <link rel="canonical" href="https://leonardobaptista-dev.github.io/website/">
 
-<!DOCTYPE html>
-<html lang="pt-BR">
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Leonardo Baptista</title>
-    <meta name="description" content="Desenvolvedor Web Python">
-    <meta name="theme-color" content="#2B3137">
-    <link rel="stylesheet" href="./assets/css/style.css"></style>
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://leonardobaptista-dev.github.io/website/">
+  <meta property="og:title" content="Leonardo Baptista | Desenvolvedor de IA e software full stack">
+  <meta property="og:description" content="Produtos web com IA aplicada: backend em Python, plataformas full stack, agentes com LLMs e IoT. Curitiba, PR.">
+  <meta property="og:image" content="https://leonardobaptista-dev.github.io/website/assets/img/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Leonardo Baptista, desenvolvedor de IA e software full stack">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
 
-    
-  </head>
-  <body class="is-black">
-    
+  <meta name="theme-color" content="#0f1f1b">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 
-    <header class="page__header header">
-      <div class="header__container container">
-        <div class="header__body">
-          <div class="header__leftside">
-            <a href="#" title="" class="header__logo">Leo Baptista</a>
-          </div>
-          <div class="header__rightside">
-            <div class="header__menu header-menu">
-              <ul class="header-menu__list">
-                <li class="header-menu__item">
-                  <a href="#" title="" class="header-menu__link">Home</a>
-                </li>
-                <li class="header-menu__item">
-                  <a href="https://github.com/LeonardoBaptista-dev" title="Portifólio" class="header-menu__Portifolio">Projetos</a>
-                </li>
-                <li class="header-menu__item">
-                  <a href="https://github.com/LeonardoBaptista-dev" title="Github" class="header-menu__link">Github</a>
-                </li>
-                <li class="header-menu__item">
-                  <a href="https://www.linkedin.com/in/leonardo-baptista-244653249/" title="Linkedin" class="header-menu__link">Linkedin</a>
-                </li>
-                
-              </ul>
-            </div>
-            <div class="header__changer">
-              <div class="header__language" id="languageButton">
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
-                  <path d="M17 3a2.828 2.828 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5L17 3z"></path>
-                </svg>
-              </div>
-            </div>
-            <div class="header__changer">
-              <div class="header__moon">
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
-                  <path d="M20.742 13.045a8.088 8.088 0 0 1-2.077.271c-2.135 0-4.14-.83-5.646-2.336a8.025 8.025 0 0 1-2.064-7.723A1 1 0 0 0 9.73 2.034a10.014 10.014 0 0 0-4.489 2.582c-3.898 3.898-3.898 10.243 0 14.143a9.937 9.937 0 0 0 7.072 2.93 9.93 9.93 0 0 0 7.07-2.929 10.007 10.007 0 0 0 2.583-4.491 1.001 1.001 0 0 0-1.224-1.224zm-2.772 4.301a7.947 7.947 0 0 1-5.656 2.343 7.953 7.953 0 0 1-5.658-2.344c-3.118-3.119-3.118-8.195 0-11.314a7.923 7.923 0 0 1 2.06-1.483 10.027 10.027 0 0 0 2.89 7.848 9.972 9.972 0 0 0 7.848 2.891 8.036 8.036 0 0 1-1.484 2.059z"></path>
-                </svg>
-              </div>
-            </div>
-            
-            
-            <div class="header__mob">
-              <div class="header__mob-menu">
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
-                  <path d="M4 6h16v2H4zm0 5h16v2H4zm0 5h16v2H4z"></path>
-                </svg>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </header>
+  <script>
+    (function () {
+      var d = document.documentElement, t = null, l = null;
+      try { t = localStorage.getItem('theme'); l = localStorage.getItem('lang'); } catch (e) {}
+      d.setAttribute('data-theme', t === 'light' ? 'light' : 'dark');
+      if (l === 'en') { d.setAttribute('lang', 'en'); d.classList.add('is-en'); }
+    })();
+  </script>
 
-    <div class="page__intro intro">
-      
-      <div class="intro__container container">
-        
-        <div class="intro__body">
-          <div class="intro__content">
-            <h1 class="intro__title">Olá, eu sou <span>Leonardo</span></h1>
-            <span class="intro__position">Desenvolvedor Python Junior</span>
-            <p class="intro__text">
-              
-              Em meu portifólio tenho projetos variados do frontend ao backend, utilizo tecnologias como HTML, Css, Bootstrap, JavaScript, porém, desde o início da minha trajetória, dediquei meu foco ao aprimoramento em Python, concentrando esforços em frameworks como Django, Flask, FastAPI e Selenium. Além disso, possuo alguns projetos em ciência de dados, onde utilizo o Jupyter como IDE e as bibliotecas Pandas, Numpy, Matplotlib e Seaborn.
-              <br><br>
-              Atualmente, sou estudante do Curso Superior de Tecnologia em Análise e Desenvolvimento de Sistemas do IFPR.
-              <br><br>
-              Minha busca por conhecimento inclui estudos em estrutura de dados, arquitetura de software e práticas de DevOps, com recente interesse em tecnologias como Docker e Kubernetes. 
-              <br><br>
-              Profissionalmente, atuo no desenvolvimento de sites, sistemas web e scripts para automação de processos. Busco oportunidades para expandir meu conhecimento em projetos desafiadores e contribuir significativamente. Estou disponível para colaborar com OSCs e dedicar tempo para causas sociais. Meu foco é buscar constantemente novos desafios e oportunidades para crescimento profissional.
-            
-                 
-            </p>
-            
-            <div class="intro__socials intro-soc">
-              <div class="intro-soc__item">
-                <a href="https://github.com/LeonardoBaptista-dev" title="Github" class="intro-soc__link">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
-                    <path fill-rule="evenodd" clip-rule="evenodd" d="M12.026 2c-5.509 0-9.974 4.465-9.974 9.974 0 4.406 2.857 8.145 6.821 9.465.499.09.679-.217.679-.481 0-.237-.008-.865-.011-1.696-2.775.602-3.361-1.338-3.361-1.338-.452-1.152-1.107-1.459-1.107-1.459-.905-.619.069-.605.069-.605 1.002.07 1.527 1.028 1.527 1.028.89 1.524 2.336 1.084 2.902.829.091-.645.351-1.085.635-1.334-2.214-.251-4.542-1.107-4.542-4.93 0-1.087.389-1.979 1.024-2.675-.101-.253-.446-1.268.099-2.64 0 0 .837-.269 2.742 1.021a9.582 9.582 0 0 1 2.496-.336 9.554 9.554 0 0 1 2.496.336c1.906-1.291 2.742-1.021 2.742-1.021.545 1.372.203 2.387.099 2.64.64.696 1.024 1.587 1.024 2.675 0 3.833-2.33 4.675-4.552 4.922.355.308.675.916.675 1.846 0 1.334-.012 2.41-.012 2.737 0 .267.178.577.687.479C19.146 20.115 22 16.379 22 11.974 22 6.465 17.535 2 12.026 2z"></path>
-                  </svg>
-                </a>
-              </div>
-              <div class="intro-soc__item">
-                <a href="https://www.linkedin.com/in/leonardo-baptista-244653249/" title="Linkedin" class="intro-soc__link">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
-                    <circle cx="4.983" cy="5.009" r="2.188"></circle>
-                    <path d="M9.237 8.855v12.139h3.769v-6.003c0-1.584.298-3.118 2.262-3.118 1.937 0 1.961 1.811 1.961 3.218v5.904H21v-6.657c0-3.27-.704-5.783-4.526-5.783-1.835 0-3.065 1.007-3.568 1.96h-.051v-1.66H9.237zm-6.142 0H6.87v12.139H3.095z"></path>
-                  </svg>
-                </a>
-              </div>
-              <div class="intro-soc__item">
-                <a href="mailto:leonardobaptista.dev@gmail.com" title="Email" class="intro-soc__link">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
-                    <path d="m18.73 5.41-1.28 1L12 10.46 6.55 6.37l-1.28-1A2 2 0 0 0 2 7.05v11.59A1.36 1.36 0 0 0 3.36 20h3.19v-7.72L12 16.37l5.45-4.09V20h3.19A1.36 1.36 0 0 0 22 18.64V7.05a2 2 0 0 0-3.27-1.64z"></path>
-                  </svg>
-                </a>
-              </div>
-            </div>
-          </div>
-          <svg class="intro__blob" viewBox="0 0 479 467" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-            <mask id="mask0" mask-type="alpha">
-              <path d="M9.19024 145.964C34.0253 76.5814 114.865 54.7299 184.111 29.4823C245.804 6.98884 311.86 -14.9503 370.735 14.143C431.207 44.026 467.948 107.508 477.191 174.311C485.897 237.229 454.931 294.377 416.506 344.954C373.74 401.245 326.068 462.801 255.442 466.189C179.416 469.835 111.552 422.137 65.1576 361.805C17.4835 299.81 -17.1617 219.583 9.19024 145.964Z"/>
-            </mask>
-            <g mask="url(#mask0)">
-              <path d="M9.19024 145.964C34.0253 76.5814 114.865 54.7299 184.111 29.4823C245.804 6.98884 311.86 -14.9503 370.735 14.143C431.207 44.026 467.948 107.508 477.191 174.311C485.897 237.229 454.931 294.377 416.506 344.954C373.74 401.245 326.068 462.801 255.442 466.189C179.416 469.835 111.552 422.137 65.1576 361.805C17.4835 299.81 -17.1617 219.583 9.19024 145.964Z"/>
-              <image class="intro__blob-img" x="70" y="0" href="./assets/img/perfil2.png"/>
-            </g>
-          </svg>
-        </div>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Leonardo Baptista",
+    "jobTitle": "Desenvolvedor de IA",
+    "email": "mailto:leonardobaptista.dev@gmail.com",
+    "url": "https://leonardobaptista-dev.github.io/website/",
+    "image": "https://leonardobaptista-dev.github.io/website/assets/img/leonardo-baptista-800.png",
+    "address": { "@type": "PostalAddress", "addressLocality": "Curitiba", "addressRegion": "PR", "addressCountry": "BR" },
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "Instituto Federal do Paraná" },
+    "sameAs": [
+      "https://github.com/LeonardoBaptista-dev",
+      "https://www.linkedin.com/in/leonardo-baptista-244653249/"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip">Pular para o conteúdo</a>
+
+  <header class="bar">
+    <div class="bar__inner wrap">
+      <a class="mark" href="#top" aria-label="Leonardo Baptista, início" data-i18n-attr="aria-label:homeLabel">
+        <svg viewBox="0 0 40 40" width="36" height="36" aria-hidden="true"><use href="#monogram"/></svg>
+        <span class="mark__name">Leonardo Baptista</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Seções" data-i18n-attr="aria-label:navLabel">
+        <ul>
+          <li><a href="#sobre" data-i18n="navAbout">Sobre</a></li>
+          <li><a href="#experiencia" data-i18n="navWork">Experiência</a></li>
+          <li><a href="#projetos" data-i18n="navProjects">Projetos</a></li>
+          <li><a href="#formacao" data-i18n="navEdu">Formação</a></li>
+          <li><a href="#contato" data-i18n="navContact">Contato</a></li>
+        </ul>
+      </nav>
+
+      <div class="bar__tools">
+        <button class="tool tool--lang" type="button" id="langBtn" lang="en" aria-label="Read in English" data-i18n-attr="aria-label:langLabel;lang:langAttr">
+          <span data-i18n="langShort">EN</span>
+        </button>
+        <button class="tool" type="button" id="themeBtn" aria-label="Usar tema claro" data-i18n-attr="aria-label:themeLabel">
+          <svg class="i-sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M20 14.6A8.2 8.2 0 0 1 9.4 4a8.2 8.2 0 1 0 10.6 10.6Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+        </button>
+        <button class="tool tool--menu" type="button" id="menuBtn" aria-expanded="false" aria-controls="nav" aria-label="Menu">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 8h16M4 16h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </button>
       </div>
     </div>
-    <script src="assets/js/language.js"></script>
-    <script>
-        
-        document.querySelector(".header__moon").onclick = function() {
-            document.querySelector("body").classList.toggle("is-black");
-        }
+  </header>
 
-        document.querySelector(".header__mob-menu").onclick = function() {
-            document.querySelector(".header-menu").classList.toggle("is-active");
-        }
+  <main id="main">
+    <!-- Topo -->
+    <section class="hero wrap" id="top" aria-labelledby="hero-name">
+      <div class="hero__text">
+        <p class="hero__badge"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><use href="#i-cap"/></svg><span data-i18n="badge">Tecnólogo em ADS pelo IFPR, 2026</span></p>
+        <h1 id="hero-name" class="hero__name">Leonardo <span>Baptista</span></h1>
+        <p class="hero__role" data-i18n="role">Desenvolvedor de IA e software full stack</p>
+        <p class="hero__pitch" data-i18n="pitch">Desenvolvo produtos web com IA aplicada: backend em Python, plataformas full stack, agentes com LLMs e IoT. Antes do código, passei dez anos à frente da minha própria empresa.</p>
+        <div class="hero__actions">
+          <a class="btn btn--solid" href="#projetos" data-i18n="ctaProjects">Ver projetos</a>
+          <a class="btn btn--line" href="#contato" data-i18n="ctaContact">Entrar em contato</a>
+        </div>
+        <ul class="links" aria-label="Perfis e contato" data-i18n-attr="aria-label:linksLabel">
+          <li><a href="https://github.com/LeonardoBaptista-dev" rel="me noopener" target="_blank"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><use href="#i-gh"/></svg>GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/leonardo-baptista-244653249/" rel="me noopener" target="_blank"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><use href="#i-in"/></svg>LinkedIn</a></li>
+          <li><a href="mailto:leonardobaptista.dev@gmail.com"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><use href="#i-mail"/></svg>E-mail</a></li>
+        </ul>
+      </div>
+      <figure class="hero__photo">
+        <div class="hero__arch">
+          <picture>
+            <source type="image/webp" srcset="assets/img/leonardo-baptista-480.webp 480w, assets/img/leonardo-baptista-800.webp 800w" sizes="(min-width: 960px) 460px, 80vw">
+            <img src="assets/img/leonardo-baptista-800.png" width="800" height="800" alt="Retrato de Leonardo Baptista, sorrindo, de óculos e camisa cinza" data-i18n-attr="alt:photoAlt" fetchpriority="high">
+          </picture>
+        </div>
+        <figcaption><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><use href="#i-pin"/></svg><span data-i18n="place">Curitiba, Paraná</span></figcaption>
+      </figure>
+    </section>
 
-        console.log('%c~~> BECAUSE PERFORMANCE MATTERS <~~', 'background:#bd162c;color:#FFF;font-weight:bold;font-size:30px;font-family:monospace;');
-    </script>
-  </body>
+    <!-- Sobre -->
+    <section class="section about" id="sobre" aria-labelledby="sobre-h">
+      <div class="wrap">
+        <div class="split">
+          <h2 id="sobre-h" class="h2" data-i18n="aboutTitle">Um caminho pouco comum até o código</h2>
+          <div class="prose" data-i18n="aboutBody">
+            <p>Passei quinze anos atendendo pacientes em saúde integrativa e dez anos à frente de uma indústria de alimentos que eu mesmo fundei. Aprendi a programar sozinho, comecei a entregar sites e sistemas para clientes e, aos 36 anos, fui aprovado em 9º lugar no vestibular do IFPR.</p>
+            <p>Hoje desenvolvo plataformas com IA para a área comercial. Sei o que é vender, negociar e atender cliente. Por isso começo cada projeto pelo problema do negócio e só depois escolho a ferramenta.</p>
+          </div>
+        </div>
+
+        <ol class="path" aria-label="Trajetória" data-i18n-attr="aria-label:pathLabel">
+          <li>
+            <span class="path__year">2008</span>
+            <h3 data-i18n="p1t">Saúde integrativa</h3>
+            <p data-i18n="p1d">Acupuntura e naturoterapia, com atendimento clínico até 2023.</p>
+          </li>
+          <li>
+            <span class="path__year">2013</span>
+            <h3 data-i18n="p2t">Empresário</h3>
+            <p data-i18n="p2d">Fundei a Integrale Alimentos e cuidei de operação, vendas e clientes por dez anos.</p>
+          </li>
+          <li>
+            <span class="path__year">2021</span>
+            <h3 data-i18n="p3t">Desenvolvedor autodidata</h3>
+            <p data-i18n="p3d">Sites, sistemas e automações para pousadas, escola de surf, advocacia e clínicas.</p>
+          </li>
+          <li>
+            <span class="path__year">2024</span>
+            <h3 data-i18n="p4t">IFPR e IA</h3>
+            <p data-i18n="p4d">Aprovado em 9º lugar aos 36 anos. Desenvolvedor de IA desde outubro.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Experiência -->
+    <section class="section" id="experiencia" aria-labelledby="exp-h">
+      <div class="wrap">
+        <h2 id="exp-h" class="h2" data-i18n="expTitle">Experiência</h2>
+        <ol class="jobs">
+          <li class="job job--main">
+            <p class="job__when" data-i18n="j1when">out 2024 até hoje</p>
+            <div class="job__body">
+              <h3><span data-i18n="j1role">Desenvolvedor de IA</span><span class="job__org">Sucesso em Vendas</span></h3>
+              <p class="job__lead" data-i18n="j1lead">Desenvolvo plataformas de inteligência comercial com IA em um hub de soluções em vendas.</p>
+              <ul class="job__list" data-i18n="j1list">
+                <li>Assistente de coaching comercial com IA, em versão web e mobile.</li>
+                <li>Plataforma de assessment multi-tenant para seleção de vendedores, com relatórios automáticos.</li>
+                <li>Gerador de metodologias de vendas B2B e B2C com IA generativa.</li>
+                <li>Orquestração de agentes SDR no WhatsApp, com reativação de leads.</li>
+                <li>Plataformas web de gestão e de treinamento comercial, dashboards e BI.</li>
+                <li>Automações e integrações com Google Drive, SharePoint, Power BI e plataformas de EAD.</li>
+              </ul>
+              <p class="stack">Python, FastAPI, TypeScript, Next.js, React Native, Supabase, PostgreSQL, Google Gemini, LangChain, WhatsApp, Docker, Coolify, Vercel</p>
+              <p class="job__note" data-i18n="j1note">Cerca de 2.000 commits na organização desde 2024.</p>
+            </div>
+          </li>
+          <li class="job">
+            <p class="job__when" data-i18n="j2when">mai a out 2024</p>
+            <div class="job__body">
+              <h3><span data-i18n="j2role">Trainee em Operações, Tecnologia e Inovação</span><span class="job__org">Sucesso em Vendas</span></h3>
+              <p data-i18n="j2d">Estágio. Automações em Python com interface para os usuários, apoio a análises em Power BI, adaptação e teste de software.</p>
+            </div>
+          </li>
+          <li class="job">
+            <p class="job__when" data-i18n="j3when">jun 2021 a abr 2024</p>
+            <div class="job__body">
+              <h3><span data-i18n="j3role">Desenvolvedor web</span><span class="job__org" data-i18n="j3org">Autônomo</span></h3>
+              <p data-i18n="j3d">Sites, sistemas web e automações para pousadas, escola de surf, escritório de advocacia e clínicas.</p>
+            </div>
+          </li>
+          <li class="job">
+            <p class="job__when" data-i18n="j4when">fev 2013 a mar 2023</p>
+            <div class="job__body">
+              <h3><span data-i18n="j4role">Proprietário</span><span class="job__org">Integrale Alimentos</span></h3>
+              <p data-i18n="j4d">Fundei e geri uma indústria de tortas para cafés de Curitiba: operação, vendas e relacionamento com clientes.</p>
+            </div>
+          </li>
+          <li class="job">
+            <p class="job__when" data-i18n="j5when">2008 a 2023</p>
+            <div class="job__body">
+              <h3><span data-i18n="j5role">Saúde integrativa</span><span class="job__org" data-i18n="j5org">Acupuntura e naturoterapia</span></h3>
+              <p data-i18n="j5d">Atendimento clínico em consultório.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Projetos -->
+    <section class="section" id="projetos" aria-labelledby="proj-h">
+      <div class="wrap">
+        <div class="split split--head">
+          <h2 id="proj-h" class="h2" data-i18n="projTitle">Projetos</h2>
+          <p class="section__intro" data-i18n="projIntro">Produtos que criei por conta própria. A maioria tem código privado; quando há versão no ar, o link está aqui.</p>
+        </div>
+
+        <article class="feature" aria-labelledby="cp-h">
+          <div class="feature__main">
+            <p class="feature__tag" data-i18n="cpTag">Projeto principal, em produção</p>
+            <h3 id="cp-h" class="feature__name">CertPhyto</h3>
+            <p class="feature__desc" data-i18n="cpDesc">Monitoramento IoT e certificação do armazenamento de plantas medicinais. Sensores acompanham as condições de guarda, a IA redige o laudo e o resultado vira um certificado verificável.</p>
+            <div class="feature__actions">
+              <a class="btn btn--solid" href="https://www.certphyto.com" target="_blank" rel="noopener" data-i18n="cpLink">Abrir certphyto.com</a>
+              <span class="private"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><use href="#i-lock"/></svg><span data-i18n="private">Código privado</span></span>
+            </div>
+          </div>
+          <dl class="facts">
+            <div><dt data-i18n="cpF1t">TCC</dt><dd data-i18n="cpF1d">Aprovado com nota 9,5 no IFPR</dd></div>
+            <div><dt data-i18n="cpF2t">Pesquisa</dt><dd data-i18n="cpF2d">Base de projetos de pesquisa e inovação no IFPR</dd></div>
+            <div><dt data-i18n="cpF3t">Feiras</dt><dd data-i18n="cpF3d">IFTech 2025 e IFTech 2026</dd></div>
+            <div><dt>Stack</dt><dd>FastAPI, Next.js, PostgreSQL, Tuya IoT, Google Gemini, Docker</dd></div>
+          </dl>
+        </article>
+
+        <ul class="projects">
+          <li class="project">
+            <h3>GestãoLeve</h3>
+            <p data-i18n="glDesc">ERP SaaS para micro e pequenas empresas: orçamento, venda e ordem de serviço, estoque, financeiro e nota fiscal automática. As telas se moldam ao segmento de cada empresa.</p>
+            <p class="stack">Python, TypeScript, PostgreSQL, Docker</p>
+            <p class="private"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><use href="#i-lock"/></svg><span data-i18n="private">Código privado</span></p>
+          </li>
+          <li class="project">
+            <h3>AgentFlow</h3>
+            <p data-i18n="afDesc">Plataforma multiagente de vendas no WhatsApp. Cada cliente tem seus agentes SDR isolados, com reativação de leads e conexão do número por QR code.</p>
+            <p class="stack">FastAPI, PostgreSQL, Evolution API, Gemini, WebSocket, Docker</p>
+            <p class="private"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><use href="#i-lock"/></svg><span data-i18n="private">Código privado</span></p>
+          </li>
+          <li class="project">
+            <h3>Cashfy</h3>
+            <p data-i18n="cfDesc">Inteligência comercial para representantes: cotação, comparação de preços, contratos e auditoria de pedidos e comissões.</p>
+            <p class="stack">Next.js, FastAPI, PostgreSQL, Docker</p>
+            <p class="private"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><use href="#i-lock"/></svg><span data-i18n="private">Código privado</span></p>
+          </li>
+          <li class="project">
+            <h3>IAmSurfer</h3>
+            <p data-i18n="iasDesc">Rede social para surfistas, na web e em app para iOS e Android: feed, perfis, seguidores e mensagens.</p>
+            <p class="stack">Flask, PostgreSQL, Expo, React Native, TypeScript</p>
+            <p class="private"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><use href="#i-lock"/></svg><span data-i18n="private">Código privado</span></p>
+          </li>
+          <li class="project">
+            <h3>Cryptobot</h3>
+            <p data-i18n="cbDesc">Bot de trading com filtro de regime de mercado, leitura de volume e gestão de risco com stop, saída parcial e trailing.</p>
+            <p class="stack">Python</p>
+            <p class="private"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><use href="#i-lock"/></svg><span data-i18n="private">Código privado</span></p>
+          </li>
+          <li class="project">
+            <h3 data-i18n="avTitle">Gestão audiovisual</h3>
+            <p data-i18n="avDesc">Sistema de gestão de produções feito sob encomenda para uma produtora de filmes.</p>
+            <p class="stack">Python, TypeScript, Docker</p>
+            <p class="private"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><use href="#i-lock"/></svg><span data-i18n="private">Código privado</span></p>
+          </li>
+        </ul>
+
+        <div class="others">
+          <h3 class="h3" data-i18n="othersTitle">Outros trabalhos, com código aberto</h3>
+          <dl class="others__list">
+            <div>
+              <dt data-i18n="oSites">Sites para clientes</dt>
+              <dd>
+                <span class="others__links">
+                  <a href="https://github.com/LeonardoBaptista-dev/apn-surf-site" target="_blank" rel="noopener">APN Surf</a>
+                  <a href="https://github.com/LeonardoBaptista-dev/cantodaaracua" target="_blank" rel="noopener">Canto da Aracuã</a>
+                  <a href="https://github.com/LeonardoBaptista-dev/site_marau" target="_blank" rel="noopener">Península de Marau</a>
+                </span>
+                <span class="stack">HTML, SCSS, JavaScript</span>
+              </dd>
+            </div>
+            <div>
+              <dt data-i18n="oData">Ciência de dados</dt>
+              <dd>
+                <span class="others__links">
+                  <a href="https://github.com/LeonardoBaptista-dev/Machine-Learning-para-prever-se-uma-compra-ser--efetivada-atrav-s-do-E-Commerce" target="_blank" rel="noopener" data-i18n="oData1">Previsão de vendas com machine learning</a>
+                  <a href="https://github.com/LeonardoBaptista-dev/An-lise-de-Dados---Banco-e-clientes" target="_blank" rel="noopener" data-i18n="oData2">Análise de cancelamento de cartões</a>
+                </span>
+                <span class="stack">Python, scikit-learn, Pandas</span>
+              </dd>
+            </div>
+            <div>
+              <dt>Naturo Lab</dt>
+              <dd>
+                <span class="others__links">
+                  <a href="https://github.com/LeonardoBaptista-dev/Naturo_lab" target="_blank" rel="noopener" data-i18n="oNaturo">Gestão de pacientes com área do profissional, do cliente e chat</a>
+                </span>
+                <span class="stack">Django, SQL</span>
+              </dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- Formação -->
+    <section class="section" id="formacao" aria-labelledby="edu-h">
+      <div class="wrap">
+        <h2 id="edu-h" class="h2" data-i18n="eduTitle">Formação, pesquisa e extensão</h2>
+
+        <div class="degree">
+          <div class="degree__main">
+            <h3 data-i18n="degTitle">Tecnólogo em Análise e Desenvolvimento de Sistemas</h3>
+            <p data-i18n="degWhere">IFPR Campus Colombo, 2024 a 2026. Curso com conceito 5 no MEC.</p>
+            <p class="degree__tcc" data-i18n="degTcc">TCC: <cite>CertPhyto: plataforma IoT e inteligência artificial para monitoramento e certificação de cultivos fitoterápicos</cite>.</p>
+          </div>
+          <dl class="scores">
+            <div><dt data-i18n="sIra">Coeficiente de rendimento</dt><dd data-i18n="sIraV">88,97<small> de 100</small></dd></div>
+            <div><dt data-i18n="sTcc">Nota do TCC</dt><dd data-i18n="sTccV">9,5</dd></div>
+          </dl>
+        </div>
+
+        <div class="cols">
+          <div>
+            <h3 class="h3" data-i18n="resTitle">Pesquisa e inovação</h3>
+            <ul class="plain" data-i18n="resList">
+              <li>Aplicação de aprendizado de máquina para estabilidade de medicamentos fitoterápicos. <span class="muted">Projeto de pesquisa, em execução.</span></li>
+              <li>CertPhyto: certificação de armazenamento de fitoterápicos com aprendizagem de máquina. <span class="muted">IX Feira de Inovação Tecnológica, IFTech 2025.</span></li>
+              <li>Plataforma IoT com IA para certificação de cultivos fitoterápicos. <span class="muted">X Feira de Inovação Tecnológica, IFTech 2026.</span></li>
+              <li>Apresentações na X ME²PI do IFPR Colombo (2025) e na Semana de Inovação do Município de Colombo.</li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="h3" data-i18n="extTitle">Extensão e comunidade</h3>
+            <ul class="plain" data-i18n="extList">
+              <li>Organizei o minicurso <cite>Domine o digital: seu negócio no Google</cite> (2025), do projeto Tecnologias a Favor do Seu Negócio, para microempreendedores.</li>
+              <li>Organizei o Minicurso de Inteligência Artificial para Docentes (2026), do projeto Conectando Saberes.</li>
+              <li>Participei do 1º Pint of Science Colombo (2026) e dos Seminários de Informática do IFPR (2025 e 2026).</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Competências -->
+    <section class="section" id="competencias" aria-labelledby="sk-h">
+      <div class="wrap">
+        <h2 id="sk-h" class="h2" data-i18n="skTitle">Competências</h2>
+        <dl class="skills">
+          <div><dt data-i18n="skAi">IA</dt><dd data-i18n="skAiD">LLMs (Google Gemini, OpenAI), LangChain, agentes, engenharia de prompt, RAG, machine learning com scikit-learn</dd></div>
+          <div><dt>Backend</dt><dd data-i18n="skBeD">Python, FastAPI, Django, Flask, SQLAlchemy, APIs REST, WebSocket, autenticação JWT e RBAC</dd></div>
+          <div><dt data-i18n="skFe">Frontend e mobile</dt><dd>TypeScript, JavaScript, Next.js, React, Tailwind CSS, React Native (Expo)</dd></div>
+          <div><dt data-i18n="skData">Dados</dt><dd>PostgreSQL, Supabase, SQLite, NoSQL, Pandas, Power BI</dd></div>
+          <div><dt>Infra</dt><dd data-i18n="skInfraD">Docker, Docker Compose, Coolify, Vercel, deploy contínuo por push, Linux e VPS</dd></div>
+          <div><dt>IoT</dt><dd data-i18n="skIotD">Integração cloud-to-cloud (Tuya OpenAPI, mensageria Pulsar) e sistemas embarcados</dd></div>
+          <div><dt data-i18n="skSec">Segurança</dt><dd data-i18n="skSecD">LGPD, Marco Civil da Internet (guarda de logs), isolamento multi-tenant</dd></div>
+          <div><dt data-i18n="skBiz">Negócio</dt><dd data-i18n="skBizD">Dez anos como empresário, vendas, atendimento e plano de negócios</dd></div>
+        </dl>
+        <p class="skills__more" data-i18n="skLangs">Também programo em Java e C/C++.</p>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section class="section contact" id="contato" aria-labelledby="ct-h">
+      <div class="wrap">
+        <h2 id="ct-h" class="contact__title" data-i18n="ctTitle">Tem um produto para tirar do papel?</h2>
+        <p class="contact__text" data-i18n="ctText">Converso sobre vagas, projetos e IA aplicada a negócios. Moro em Curitiba e trabalho em formato híbrido.</p>
+        <a class="contact__mail" href="mailto:leonardobaptista.dev@gmail.com"><span>leonardobaptista.dev</span><span>@gmail.com</span></a>
+        <ul class="links">
+          <li><a href="https://github.com/LeonardoBaptista-dev" rel="me noopener" target="_blank"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><use href="#i-gh"/></svg>GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/leonardo-baptista-244653249/" rel="me noopener" target="_blank"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><use href="#i-in"/></svg>LinkedIn</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot__inner">
+      <p>© <span id="year">2026</span> Leonardo Baptista</p>
+      <a href="#top" data-i18n="toTop">Voltar ao topo</a>
+    </div>
+  </footer>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="monogram" viewBox="0 0 40 40">
+      <rect x="1" y="1" width="38" height="38" rx="12" fill="var(--accent)"/>
+      <path d="M10.5 11v18h7.5" fill="none" stroke="var(--on-accent)" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M21.5 11v18h4.6a4.6 4.6 0 0 0 0-9.2H21.5M21.5 11h3.6a4.4 4.4 0 0 1 0 8.8" fill="none" stroke="var(--on-accent)" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-gh" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.3 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></symbol>
+    <symbol id="i-in" viewBox="0 0 24 24"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45Z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M3.5 6.5h17v11h-17z"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="m3.5 7 8.5 6.5L20.5 7"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+    <symbol id="i-cap" viewBox="0 0 24 24"><path d="M2.5 9 12 4.5 21.5 9 12 13.5Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M6.5 11v4.5c1.6 1.5 3.4 2.2 5.5 2.2s3.9-.7 5.5-2.2V11M21.5 9v5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.3" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  </svg>
+
+  <script src="assets/js/main.js"></script>
+</body>
 </html>
-
