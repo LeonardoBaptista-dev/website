@@ -83,7 +83,6 @@
     cpF3t: 'Fairs',
     cpF3d: 'IFTech 2025 and IFTech 2026',
     glDesc: 'SaaS ERP for micro and small businesses: quotes, sales and work orders, inventory, finance and automatic invoicing. Screens adapt to each business segment.',
-    afDesc: 'Multi-agent sales platform on WhatsApp. Each client gets isolated SDR agents, lead reactivation and number pairing by QR code.',
     cfDesc: 'Sales intelligence for sales reps: quoting, price comparison, contracts, and auditing of orders and commissions.',
     iasDesc: 'Social network for surfers, on the web and as an iOS and Android app: feed, profiles, followers and messaging.',
     cbDesc: 'Trading bot with a market regime filter, volume analysis and risk management with stops, partial exits and trailing.',
