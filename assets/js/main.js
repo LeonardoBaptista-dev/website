@@ -46,7 +46,7 @@
     expTitle: 'Experience',
     j1when: 'Oct 2024 to present',
     j1role: 'AI Developer',
-    j1lead: 'I build AI-powered sales intelligence platforms for a sales solutions company.',
+    j1lead: 'I provide development services to Sucesso em Vendas, a sales solutions company, building AI-powered sales intelligence platforms.',
     j1list:
       '<li>AI sales coaching assistant, on web and mobile.</li>' +
       '<li>Multi-tenant assessment platform for hiring salespeople, with automated reports.</li>' +
