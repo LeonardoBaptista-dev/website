@@ -31,7 +31,7 @@
 
     aboutTitle: 'An unusual road into software',
     aboutBody:
-      '<p>I spent fifteen years treating patients in integrative health and ten years running a food business I founded myself. I taught myself to code, started shipping websites and systems for clients, and at 36 I placed 9th in the entrance exam at IFPR, the Federal Institute of Paraná.</p>' +
+      '<p>I spent fifteen years treating patients in integrative health and ten years running a healthy food company I founded myself. I taught myself to code, started shipping websites and systems for clients, and at 36 I placed 9th in the entrance exam at IFPR, the Federal Institute of Paraná.</p>' +
       '<p>Today I build AI platforms for sales teams. I know what it takes to sell, negotiate and look after a customer, so I start every project with the business problem and pick the tools after that.</p>',
     pathLabel: 'Career path',
     p1t: 'Integrative health',
@@ -64,7 +64,7 @@
     j3d: 'Websites, web systems and automations for guesthouses, a surf school, a law firm and clinics.',
     j4when: 'Feb 2013 to Mar 2023',
     j4role: 'Owner',
-    j4d: 'Founded and ran a small pie factory supplying cafés across Curitiba: operations, sales and client relationships.',
+    j4d: 'Founded and ran a healthy food company in Curitiba: operations, sales and client relationships.',
     j5when: '2008 to 2023',
     j5role: 'Integrative health',
     j5org: 'Acupuncture and naturopathy',
