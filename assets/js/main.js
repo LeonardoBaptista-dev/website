@@ -71,7 +71,7 @@
     j5d: 'Clinical practice with patients.',
 
     projTitle: 'Projects',
-    projIntro: 'Products I built on my own. Most of the code is private; when there is a live version, the link is here.',
+    projIntro: 'Products and systems I build through <a href="https://leonardobaptista-dev.github.io/lb-tecnologia/" target="_blank" rel="noopener">LB Tecnologia</a>, my software company. Most of the code is private; when there is a live version, the link is here.',
     cpTag: 'Main project, in production',
     cpDesc: 'IoT monitoring and certification for the storage of medicinal plants. Sensors track storage conditions, AI writes the report, and the result becomes a certificate anyone can verify.',
     cpLink: 'Open certphyto.com',
@@ -84,10 +84,14 @@
     cpF3d: 'IFTech 2025 and IFTech 2026',
     glDesc: 'SaaS ERP for micro and small businesses: quotes, sales and work orders, inventory, finance and automatic invoicing. Screens adapt to each business segment.',
     cfDesc: 'Sales intelligence for sales reps: quoting, price comparison, contracts, and auditing of orders and commissions.',
+    iarDesc: 'Social network for runners, on the web and as an iOS and Android app: live GPS run recording, who you crossed paths with, challenges, badges and rankings, events, groups and race photo sales.',
     iasDesc: 'Social network for surfers, on the web and as an iOS and Android app: feed, profiles, followers and messaging.',
     cbDesc: 'Trading bot with a market regime filter, volume analysis and risk management with stops, partial exits and trailing.',
     avTitle: 'Film production manager',
     avDesc: 'Custom system to manage productions for a film production company.',
+    plEscT: 'Plantê: online school',
+    plEscD: 'Course platform built for a client: student area, store for e-books and products, Mercado Pago payments, lead capture and a sales metrics dashboard.',
+    plCorpD: 'Management of workplace wellbeing services for companies: scheduling, role-based portals, anonymous QR code feedback, improvement reports that help renew contracts and an AI support assistant.',
     othersTitle: 'Other work, open source',
     oSites: 'Client websites',
     oData: 'Data science',
@@ -130,6 +134,7 @@
 
     ctTitle: 'Have a product you want to get off the ground?',
     ctText: 'I am open to roles, projects and conversations about AI for business. I am based in Curitiba, Brazil, and work in a hybrid setup.',
+    coLink: 'LB Tecnologia, my company',
     toTop: 'Back to top',
 
     docTitle: 'Leonardo Baptista | AI developer and full stack engineer',
