@@ -88,6 +88,7 @@
     iasDesc: 'Social network for surfers, on the web and as an iOS and Android app: feed, profiles, followers and messaging.',
     cbDesc: 'Trading bot with a market regime filter, volume analysis and risk management with stops, partial exits and trailing.',
     avDesc: 'Audiovisual production management system built for the production company: budgets, cast and crew contracts with e-signature, payments, withheld taxes and bank statement reconciliation.',
+    maDesc: 'Real estate intelligence for Casagrande Imóveis: value calculator, showcase and panel. I was the technical lead, brought everything live and created the skills that let the client safely evolve the product with an AI agent.',
     plEscT: 'Plantê: online school',
     plEscD: 'Course platform built for a client: student area, store for e-books and products, Mercado Pago payments, lead capture and a sales metrics dashboard.',
     plCorpD: 'Management of workplace wellbeing services for companies: scheduling, role-based portals, anonymous QR code feedback, improvement reports that help renew contracts and an AI support assistant.',
